@@ -1,0 +1,14 @@
+{
+  "name": "lawyer-site",
+  "version": "1.0.0",
+  "description": "钱澄 | 专注商事争议解决",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}

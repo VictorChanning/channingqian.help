@@ -1,0 +1,28 @@
+# 依赖
+node_modules/
+
+# 构建产物
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+
+# 调试/临时文件
+preview-server.cjs
+preview.log
+preview-err.log
+install.bat
+install.ps1
+install-deps.js
+install_vercel.bat
+find_npm.bat
+start-dev.bat
+启动开发服务器.bat
+安装Vercel.bat
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.log
+
+# 编辑器
+.vscode/
+.idea/

@@ -1,0 +1,168 @@
+/**
+ * 自定义律师网站样式
+ * 钱澄 | 专注商事争议解决
+ */
+
+/* 主题色 */
+:root {
+  --vp-c-brand-1: #1a365d;
+  --vp-c-brand-2: #2c5282;
+  --vp-c-brand-3: #3182ce;
+  --vp-c-brand-soft: rgba(26, 54, 93, 0.12);
+}
+
+/* 首页 Hero 区域 */
+.VPHome {
+  padding-bottom: 0;
+}
+
+/* Hero 标题 */
+.hero h1 {
+  font-size: 3.5rem !important;
+  background: linear-gradient(135deg, var(--vp-c-brand-1), var(--vp-c-brand-3)) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+}
+
+/* 特性卡片 */
+.VPFeature {
+  background: linear-gradient(135deg, #f8fafc, #ffffff) !important;
+  border: 1px solid #e2e8f0 !important;
+  transition: all 0.3s ease !important;
+}
+
+.VPFeature:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 12px 24px rgba(26, 54, 93, 0.15) !important;
+  border-color: var(--vp-c-brand-2) !important;
+}
+
+/* 导航栏 */
+.VPNav {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.9) !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+/* 页脚 */
+.VPFooter {
+  background: linear-gradient(135deg, #1a365d, #2c5282) !important;
+  color: #f7fafc !important;
+}
+
+.VPFooter a {
+  color: #e2e8f0 !important;
+}
+
+.VPFooter a:hover {
+  color: #fff !important;
+}
+
+/* 内容区域 */
+.VPDoc {
+  padding-top: 2rem;
+}
+
+/* 标题样式 */
+.VPDoc h1 {
+  font-size: 2.25rem;
+  color: var(--vp-c-brand-1);
+  border-bottom: 3px solid var(--vp-c-brand-1);
+  padding-bottom: 0.5rem;
+}
+
+.VPDoc h2 {
+  font-size: 1.5rem;
+  color: var(--vp-c-brand-2);
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.VPDoc h3 {
+  font-size: 1.25rem;
+  color: var(--vp-c-brand-2);
+}
+
+/* 引用块 */
+.VPDoc blockquote {
+  border-left: 4px solid var(--vp-c-brand-2);
+  background: #f7fafc;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  border-radius: 0 8px 8px 0;
+}
+
+/* 表格样式 */
+.VPDoc table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.VPDoc th {
+  background: var(--vp-c-brand-1);
+  color: white;
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.VPDoc td {
+  padding: 0.875rem 1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.VPDoc tr:hover {
+  background: #f8fafc;
+}
+
+/* 代码块 */
+.VPDoc pre {
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+/* 侧边栏 */
+.VPSidebar {
+  background: #fafbfc;
+  border-right: 1px solid #e2e8f0;
+}
+
+/* 移动端适配 */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem !important;
+  }
+  
+  .hero .tagline {
+    font-size: 1rem;
+  }
+  
+  .VPFeature {
+    padding: 1.5rem;
+  }
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
