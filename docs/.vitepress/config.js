@@ -1,6 +1,9 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
+  // GitHub Pages 子路径配置
+  base: '/channingqian.help/',
+
   title: '钱澄 | 专注商事争议解决',
   description: '深耕法学理论和法律实务13年',
 
